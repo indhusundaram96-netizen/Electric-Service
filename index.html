@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sundaram A to Z — Electrical & Plumbing Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- TOP NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="Sundaram A to Z Logo" class="brand-logo">
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Desktop + Mobile Collapsible Menu -->
+      <div class="nav-menu" id="mobileMenu">
+        <nav class="nav-links" aria-label="Page sections">
+          <a href="#home" class="nav-link" data-jump="customerView">Home</a>
+          <a href="#packages" class="nav-link" data-jump="customerView">Packages</a>
+          <a href="#booking" class="nav-link" data-jump="customerView">Book Now</a>
+        </nav>
+
+        <div class="tab-nav" aria-label="View switcher">
+          <button type="button" class="tab-btn active" data-target="customerView">Book a Service</button>
+          <button type="button" class="tab-btn" data-target="staffView">
+            Staff Dashboard (<span id="bookingCount">0</span>)
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CUSTOMER VIEW -->
+  <div id="customerView" class="panel active">
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="pill-badge">TRUSTED SINCE 2014</span>
+          <h2>Reliable A to Z Electrical &amp; Plumbing Services</h2>
+          <p class="hero-desc">
+            Trusted technicians at your doorstep &mdash; fast booking, certified repairs, and transparent upfront pricing.
+          </p>
+
+          <div class="hero-checks">
+            <span>✓ Verified Technicians</span>
+            <span>✓ Same-Day Support</span>
+            <span>✓ Satisfaction Guarantee</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#booking" class="btn-primary">Book a Service &rarr;</a>
+            <a href="#packages" class="btn-outline-light">Explore Packages</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-stat-card">
+            <div class="stat-top">
+              <span class="stars">★★★★★</span>
+              <strong>4.9 / 5</strong>
+              <span class="muted">(2,400+ Reviews)</span>
+            </div>
+            <div class="stat-grid">
+              <div class="mini-stat">
+                <strong>30 Min</strong>
+                <span>Rapid Response</span>
+              </div>
+              <div class="mini-stat">
+                <strong>100%</strong>
+                <span>Verified Team</span>
+              </div>
+              <div class="mini-stat">
+                <strong>₹349</strong>
+                <span>Starting Price</span>
+              </div>
+              <div class="mini-stat">
+                <strong>24/7</strong>
+                <span>Booking Open</span>
+              </div>
+            </div>
+            <div class="stat-footer">
+              ⚡ Electrical &nbsp;&bull;&nbsp; 🔧 Plumbing &nbsp;&bull;&nbsp; 📋 Inspection
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AFFORDABLE SERVICE PACKAGES (ALL 6 SERVICES WITH REAL IMAGES) -->
+    <section id="packages" class="packages-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Affordable Service Packages</h2>
+          <p>Transparent upfront pricing with zero hidden costs &mdash; click any package to book</p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- 1. Basic Checkup -->
+          <article class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="images/basic-checkup.png" alt="Technician performing basic home electrical and plumbing checkup">
+              <span class="img-tag">Inspection</span>
+            </div>
+            <div class="pkg-body">
+              <h3>Basic Checkup</h3>
+              <div class="pkg-price">₹499</div>
+              <ul class="pkg-list">
+                <li>Electrical &amp; plumbing safety inspection</li>
+                <li>Minor tightening &amp; leak checks</li>
+                <li>Fault diagnosis &amp; repair estimate</li>
+              </ul>
+              <button type="button" class="btn-pkg" data-service="Basic Checkup (₹499)">
+                Select Package
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Full Electrical Service (Popular) -->
+          <article class="pkg-card featured">
+            <div class="pkg-img-wrap">
+              <img src="images/full-electrical.png" alt="Electrician inspecting residential electrical panel">
+              <span class="img-tag tag-popular">POPULAR</span>
+            </div>
+            <div class="pkg-body">
+              <h3>Full Electrical Service</h3>
+              <div class="pkg-price">₹1,499</div>
+              <ul class="pkg-list">
+                <li>Full wiring &amp; appliance safety check</li>
+                <li>DB box service &amp; switch replacement</li>
+                <li>Inverter / geyser connection check</li>
+              </ul>
+              <button type="button" class="btn-pkg btn-pkg-primary" data-service="Full Electrical Service (₹1,499)">
+                Select Package
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. Complete Plumbing Care -->
+          <article class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="images/plumbing-care.png" alt="Plumber servicing kitchen sink faucet and pipe fittings">
+              <span class="img-tag">Plumbing</span>
+            </div>
+            <div class="pkg-body">
+              <h3>Complete Plumbing Care</h3>
+              <div class="pkg-price">₹1,299</div>
+              <ul class="pkg-list">
+                <li>Leak detection &amp; pipe repair</li>
+                <li>Faucet, sink &amp; drain servicing</li>
+                <li>Tank &amp; pressure valve check</li>
+              </ul>
+              <button type="button" class="btn-pkg" data-service="Complete Plumbing Care (₹1,299)">
+                Select Package
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. Switch & Socket Repair -->
+          <article class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="images/switch-repair.png" alt="Electrician replacing modular wall switch and socket">
+              <span class="img-tag">Quick Fix</span>
+            </div>
+            <div class="pkg-body">
+              <h3>Switch &amp; Socket Repair</h3>
+              <div class="pkg-price">₹349</div>
+              <ul class="pkg-list">
+                <li>Modular switch &amp; socket replacement</li>
+                <li>Loose connection &amp; spark fixing</li>
+                <li>Power plug load safety testing</li>
+              </ul>
+              <button type="button" class="btn-pkg" data-service="Switch & Socket Repair (₹349)">
+                Select Package
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. DB Box & Wiring Setup -->
+          <article class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="images/db-wiring.png" alt="Senior electrician working on MCB DB distribution box">
+              <span class="img-tag">Electrical</span>
+            </div>
+            <div class="pkg-body">
+              <h3>DB Box &amp; Wiring Setup</h3>
+              <div class="pkg-price">₹6,000 <span class="price-note">onwards</span></div>
+              <ul class="pkg-list">
+                <li>MCB / RCCB breaker setup &amp; upgrades</li>
+                <li>New room or appliance wiring</li>
+                <li>Earthing &amp; voltage load balancing</li>
+              </ul>
+              <button type="button" class="btn-pkg" data-service="DB Box & Wiring Setup (₹6,000 onwards)">
+                Select Package
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. Leak Repair & Drainage -->
+          <article class="pkg-card">
+            <div class="pkg-img-wrap">
+              <img src="images/leak-drainage.png" alt="Plumber fixing bathroom pipe leak and drain trap">
+              <span class="img-tag">Drainage</span>
+            </div>
+            <div class="pkg-body">
+              <h3>Leak Repair &amp; Drainage</h3>
+              <div class="pkg-price">₹500 <span class="price-note">onwards</span></div>
+              <ul class="pkg-list">
+                <li>Concealed pipe &amp; tap leakage fixing</li>
+                <li>Sink, floor trap &amp; drain unblocking</li>
+                <li>Water pressure &amp; seal check</li>
+              </ul>
+              <button type="button" class="btn-pkg" data-service="Leak Repair & Drainage (₹500 onwards)">
+                Select Package
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE YOUR BOOKING FORM -->
+    <section id="booking" class="booking-section">
+      <div class="container">
+        <div class="booking-card">
+          <div class="booking-head">
+            <h2>Schedule Your Booking</h2>
+            <p>Fill out your details below and our team will confirm your appointment.</p>
+          </div>
+
+          <div id="formMessage" class="alert" role="alert" hidden></div>
+
+          <form id="bookingForm" novalidate>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="customer_name">Customer Name <span class="req">*</span></label>
+                <input type="text" id="customer_name" name="customer_name" placeholder="e.g., Priya Sharma" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email ID <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="e.g., priya@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="service_type">Selected Package / Service <span class="req">*</span></label>
+                <select id="service_type" name="service_type" required>
+                  <option value="Basic Checkup (₹499)">Basic Checkup (₹499)</option>
+                  <option value="Full Electrical Service (₹1,499)">Full Electrical Service (₹1,499)</option>
+                  <option value="Complete Plumbing Care (₹1,299)">Complete Plumbing Care (₹1,299)</option>
+                  <option value="Switch & Socket Repair (₹349)">Switch &amp; Socket Repair (₹349)</option>
+                  <option value="DB Box & Wiring Setup (₹6,000 onwards)">DB Box &amp; Wiring Setup (₹6,000 onwards)</option>
+                  <option value="Leak Repair & Drainage (₹500 onwards)">Leak Repair &amp; Drainage (₹500 onwards)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="preferred_date">Preferred Date <span class="req">*</span></label>
+                <input type="date" id="preferred_date" name="preferred_date" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Notes &amp; Specific Requirements <span class="optional">(Optional)</span></label>
+              <textarea id="notes" name="notes" rows="3" placeholder="e.g., Kitchen plug points need inspection..."></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="btn-primary btn-full">
+              Submit Booking Request &rarr;
+            </button>
+            <p class="form-trust">✓ No prepayment required &bull; Pay after service completion</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- STAFF DASHBOARD VIEW -->
+  <section id="staffView" class="panel container staff-section">
+    <div class="staff-card">
+      <div class="staff-header">
+        <div>
+          <h2>Staff Bookings View</h2>
+          <p class="panel-desc">Review customer requests and update their status in real time.</p>
+        </div>
+        <button type="button" id="refreshBtn" class="btn-secondary">↻ Refresh</button>
+      </div>
+
+      <div id="staffMessage" class="alert" role="alert" hidden></div>
+      <div id="bookingsContainer" class="bookings-list"></div>
+    </div>
+  </section>
+
+  <script>
+    const API_URL = 'api.php';
+
+    // Set min date to today in local timezone
+    const dateInput = document.getElementById('preferred_date');
+    const todayLocal = new Date();
+    const yyyy = todayLocal.getFullYear();
+    const mm = String(todayLocal.getMonth() + 1).padStart(2, '0');
+    const dd = String(todayLocal.getDate()).padStart(2, '0');
+    const todayStr = `${yyyy}-${mm}-${dd}`;
+    dateInput.min = todayStr;
+
+    // Mobile Hamburger Toggle
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('open');
+      hamburgerBtn.classList.remove('open');
+      hamburgerBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    hamburgerBtn.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburgerBtn.classList.toggle('open', isOpen);
+      hamburgerBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Tab switching
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.panel');
+
+    function switchTab(targetId) {
+      tabBtns.forEach(b => b.classList.toggle('active', b.dataset.target === targetId));
+      panels.forEach(p => p.classList.toggle('active', p.id === targetId));
+      if (targetId === 'staffView') {
+        loadBookings();
+      }
+      closeMobileMenu();
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.target));
+    });
+
+    // Top nav anchor links switch back to customerView & close mobile menu
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        switchTab('customerView');
+        closeMobileMenu();
+      });
+    });
+
+    // Select Package buttons -> set dropdown & scroll smoothly to booking form
+    const serviceSelect = document.getElementById('service_type');
+    document.querySelectorAll('.btn-pkg').forEach(btn => {
+      btn.addEventListener('click', () => {
+        serviceSelect.value = btn.dataset.service;
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('customer_name').focus({ preventScroll: true });
+      });
+    });
+
+    function showAlert(el, message, type) {
+      el.textContent = message;
+      el.className = `alert alert-${type}`;
+      el.hidden = false;
+    }
+
+    function hideAlert(el) {
+      el.hidden = true;
+    }
+
+    // XSS-safe DOM helper
+    function createEl(tag, className, text) {
+      const el = document.createElement(tag);
+      if (className) el.className = className;
+      if (text !== undefined && text !== null) el.textContent = text;
+      return el;
+    }
+
+    async function loadBookings() {
+      const container = document.getElementById('bookingsContainer');
+      const countEl = document.getElementById('bookingCount');
+      const staffMsg = document.getElementById('staffMessage');
+
+      try {
+        const res = await fetch(`${API_URL}?action=list`);
+        const json = await res.json();
+        if (!res.ok || !json.success) {
+          throw new Error(json.error || 'Could not load bookings.');
+        }
+
+        const bookings = json.data || [];
+        countEl.textContent = bookings.length;
+        container.innerHTML = '';
+
+        if (bookings.length === 0) {
+          const empty = createEl('div', 'empty-state');
+          empty.appendChild(createEl('h3', '', 'No bookings yet'));
+          empty.appendChild(createEl('p', '', 'When customers submit a booking request, it will appear here.'));
+          container.appendChild(empty);
+          return;
+        }
+
+        bookings.forEach(item => {
+          const card = createEl('article', 'booking-item');
+
+          const top = createEl('div', 'card-top');
+          const titleWrap = createEl('div', '');
+          titleWrap.appendChild(createEl('span', 'booking-id', `#${item.id}`));
+          titleWrap.appendChild(createEl('h3', 'service-title', item.service_type));
+          const badge = createEl('span', `badge badge-${item.status.toLowerCase()}`, item.status);
+          top.appendChild(titleWrap);
+          top.appendChild(badge);
+          card.appendChild(top);
+
+          const details = createEl('div', 'card-details');
+          const addRow = (label, value) => {
+            const row = createEl('div', 'detail-item');
+            row.appendChild(createEl('span', 'detail-label', label));
+            row.appendChild(createEl('span', 'detail-value', value));
+            details.appendChild(row);
+          };
+          addRow('Customer', item.customer_name);
+          addRow('Email', item.email);
+          addRow('Preferred Date', item.preferred_date);
+          addRow('Submitted', item.created_at);
+          card.appendChild(details);
+
+          if (item.notes && item.notes.trim() !== '') {
+            const notesBox = createEl('div', 'card-notes');
+            notesBox.appendChild(createEl('span', 'detail-label', 'Notes: '));
+            notesBox.appendChild(createEl('span', '', item.notes));
+            card.appendChild(notesBox);
+          }
+
+          const actions = createEl('div', 'card-actions');
+          const label = createEl('label', 'action-label', 'Update Status:');
+          label.setAttribute('for', `status-${item.id}`);
+
+          const select = document.createElement('select');
+          select.id = `status-${item.id}`;
+          select.className = 'status-select';
+          ['Pending', 'Confirmed', 'Completed'].forEach(st => {
+            const opt = document.createElement('option');
+            opt.value = st;
+            opt.textContent = st;
+            if (item.status === st) opt.selected = true;
+            select.appendChild(opt);
+          });
+
+          select.addEventListener('change', async () => {
+            hideAlert(staffMsg);
+            const newStatus = select.value;
+            try {
+              const updateRes = await fetch(`${API_URL}?action=update_status`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ id: item.id, status: newStatus })
+              });
+              const updateJson = await updateRes.json();
+              if (!updateRes.ok || !updateJson.success) {
+                throw new Error(updateJson.error || 'Failed to update status.');
+              }
+              badge.textContent = newStatus;
+              badge.className = `badge badge-${newStatus.toLowerCase()}`;
+              showAlert(staffMsg, `Booking #${item.id} updated to ${newStatus}.`, 'success');
+            } catch (err) {
+              showAlert(staffMsg, err.message, 'error');
+              loadBookings();
+            }
+          });
+
+          actions.appendChild(label);
+          actions.appendChild(select);
+          card.appendChild(actions);
+          container.appendChild(card);
+        });
+      } catch (err) {
+        container.innerHTML = '';
+        showAlert(staffMsg, err.message, 'error');
+      }
+    }
+
+    const form = document.getElementById('bookingForm');
+    const formMsg = document.getElementById('formMessage');
+    const submitBtn = document.getElementById('submitBtn');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      hideAlert(formMsg);
+
+      const payload = {
+        customer_name: form.customer_name.value.trim(),
+        email: form.email.value.trim(),
+        service_type: form.service_type.value.trim(),
+        preferred_date: form.preferred_date.value.trim(),
+        notes: form.notes.value.trim()
+      };
+
+      const errors = [];
+      if (!payload.customer_name) errors.push('Customer name is required.');
+      if (!payload.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
+        errors.push('Please enter a valid email address.');
+      }
+      if (!payload.service_type) errors.push('Please select a service type.');
+      if (!payload.preferred_date) {
+        errors.push('Please select a preferred date.');
+      } else if (payload.preferred_date < todayStr) {
+        errors.push('Preferred date cannot be in the past.');
+      }
+
+      if (errors.length > 0) {
+        showAlert(formMsg, errors.join(' '), 'error');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Submitting...';
+
+      try {
+        const res = await fetch(`${API_URL}?action=create`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const json = await res.json();
+        if (!res.ok || !json.success) {
+          throw new Error(json.error || 'Could not submit booking.');
+        }
+        showAlert(formMsg, `Your service request (#${json.data.id}) has been received! Status: Pending.`, 'success');
+        form.reset();
+        loadBookings();
+      } catch (err) {
+        showAlert(formMsg, err.message, 'error');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit Booking Request →';
+      }
+    });
+
+    document.getElementById('refreshBtn').addEventListener('click', loadBookings);
+    loadBookings();
+  </script>
+</body>
+</html>
